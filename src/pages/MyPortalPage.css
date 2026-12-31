@@ -1,0 +1,212 @@
+.my-portal-page {
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+}
+
+.portal-header-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.portal-info-bar {
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-md);
+  padding: 14px 18px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.portal-info-bar__stat {
+  font-size: 0.92rem;
+  color: var(--text-secondary);
+}
+
+.portal-info-bar__stat strong {
+  color: var(--navy-900);
+  font-family: var(--font-heading);
+  font-size: 1rem;
+}
+
+.portal-info-bar__note {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  font-size: 0.82rem;
+  font-weight: 500;
+  color: var(--success-700);
+  background-color: var(--success-50);
+  padding: 5px 12px;
+  border-radius: var(--radius-full);
+}
+
+.confirm-banner {
+  background-color: var(--danger-50);
+  border: 1px solid #fecaca;
+  border-radius: var(--radius-md);
+  padding: 16px 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.confirm-banner strong {
+  display: block;
+  font-family: var(--font-heading);
+  font-size: 0.96rem;
+  color: var(--danger-700);
+}
+
+.confirm-banner p {
+  font-size: 0.85rem;
+  color: #7f1d1d;
+  margin-top: 2px;
+}
+
+.confirm-banner__actions {
+  display: flex;
+  gap: 8px;
+}
+
+.btn-danger-solid {
+  background-color: var(--danger-600);
+  color: #ffffff;
+  border: 1px solid var(--danger-600);
+}
+
+.btn-danger-solid:hover {
+  background-color: var(--danger-700);
+  border-color: var(--danger-700);
+}
+
+.saved-search-bar {
+  max-width: 480px;
+}
+
+/* Grouped Category Sections in My Portal */
+.portal-sections {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.portal-section {
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-color);
+  border-top: 4px solid var(--blue-600);
+  border-radius: var(--radius-xl);
+  padding: 22px;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  box-shadow: var(--shadow-xs);
+}
+
+.portal-section--blue { border-top-color: #1d4ed8; }
+.portal-section--indigo { border-top-color: #4338ca; }
+.portal-section--cyan { border-top-color: #0e7490; }
+.portal-section--emerald { border-top-color: #15803d; }
+.portal-section--amber { border-top-color: #b45309; }
+.portal-section--violet { border-top-color: #6d28d9; }
+.portal-section--rose { border-top-color: #be123c; }
+.portal-section--navy { border-top-color: #0b1f3a; }
+.portal-section--teal { border-top-color: #0f766e; }
+.portal-section--sky { border-top-color: #0369a1; }
+
+.portal-section__header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  flex-wrap: wrap;
+  padding-bottom: 14px;
+  border-bottom: 1px solid var(--border-color);
+}
+
+.portal-section__title-wrap {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.portal-section__icon {
+  width: 42px;
+  height: 42px;
+  border-radius: var(--radius-md);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.portal-section__title {
+  font-size: 1.12rem;
+  font-weight: 800;
+  color: var(--navy-900);
+  line-height: 1.25;
+}
+
+.portal-section__meta {
+  display: inline-block;
+  font-size: 0.78rem;
+  font-weight: 600;
+  color: var(--text-muted);
+  margin-top: 2px;
+}
+
+.portal-section__add-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 0.82rem;
+  font-weight: 600;
+  color: var(--blue-600);
+  background-color: var(--blue-50);
+  border: 1px solid var(--blue-100);
+  padding: 7px 12px;
+  border-radius: var(--radius-sm);
+  transition: background-color var(--transition-fast), border-color var(--transition-fast);
+  white-space: nowrap;
+}
+
+.portal-section__add-link:hover {
+  background-color: var(--blue-100);
+  border-color: #93c5fd;
+}
+
+.portal-section__grid .portal-card {
+  background-color: var(--bg-subtle);
+}
+
+.portal-section__grid .portal-card:hover {
+  background-color: var(--bg-surface);
+}
+
+@media (max-width: 640px) {
+  .portal-section {
+    padding: 16px;
+  }
+
+  .portal-header-actions {
+    width: 100%;
+  }
+
+  .portal-header-actions .btn {
+    flex: 1;
+  }
+
+  .confirm-banner__actions {
+    width: 100%;
+  }
+
+  .confirm-banner__actions .btn {
+    flex: 1;
+  }
+}
